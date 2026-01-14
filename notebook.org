@@ -1,0 +1,7 @@
+#+property: header-args:python :noweb yes :session *notebook* :results none
+
+* Notebook
+
+#+begin_src python
+a = 2
+#+end_src
